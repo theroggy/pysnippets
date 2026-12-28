@@ -2,9 +2,10 @@ name: pysnippets
 channels:
   - conda-forge
 dependencies:
-  - python=3.12
+  - python=3.13
   - pip
   # required
+  - gdal
   - geofileops
   - geopandas-base
   - matplotlib
@@ -16,4 +17,4 @@ dependencies:
   #- rasterio
   - shapely
   # linting
-  - ruff =0.15.7
+  - ruff =0.17.8
